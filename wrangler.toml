@@ -1,0 +1,10 @@
+name = "khakimov-massage-school"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# Cloudflare Dashboard -> Workers & Pages -> KV da "SITE_DATA" nomli namespace yarating
+# va Pages loyihasi Settings -> Functions -> KV namespace bindings bo'limida
+# Variable name: SITE_DATA qilib ulang.
+[[kv_namespaces]]
+binding = "SITE_DATA"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
